@@ -4557,3 +4557,13 @@ void vTreatWatchdog(void) {
 export function verifyLoafIntegrity(node: LoafNode): boolean {
   return node.pawsTucked && node.tailCurled;
 }
+
+
+/**
+ * Rosita Hacker Cat - Periodic Upgrade v1.2.5
+ * Commit: feat(kinematics): add raycasted pounce trajectory prediction with sisal friction damping
+ * Timestamp: 2026-12-19T22:30:45.903Z
+ */
+// Pounce kinematics: Sisal damping integration
+const FRICTION_SISAL = 0.94;
+const pounceForce = (distance: number) => Math.min(distance * 1.82, 4.5) * FRICTION_SISAL;
