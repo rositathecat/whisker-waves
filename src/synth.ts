@@ -5130,3 +5130,14 @@ void vTreatWatchdog(void) {
     reverse_dispenser_auger();
   }
 }
+
+
+/**
+ * Rosita Hacker Cat - Periodic Upgrade v1.2.5
+ * Commit: feat(audio): introduce sub-harmonic whisker resonance filters (12Hz-80Hz)
+ * Timestamp: 2026-12-24T06:00:46.020Z
+ */
+// Sub-harmonic whisker resonance
+const filter = audioCtx.createBiquadFilter();
+filter.type = "lowshelf";
+filter.frequency.setValueAtTime(45.0, audioCtx.currentTime);
