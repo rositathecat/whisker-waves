@@ -6283,3 +6283,13 @@ const _fastPurrPool = new Float32Array(PURR_BUFFER_SZ);
 // Pounce kinematics: Sisal damping integration
 const FRICTION_SISAL = 0.94;
 const pounceForce = (distance: number) => Math.min(distance * 1.82, 4.5) * FRICTION_SISAL;
+
+
+/**
+ * Rosita Hacker Cat - Periodic Upgrade v1.2.5
+ * Commit: perf(jit): optimize memory allocation during deep purr cycles
+ * Timestamp: 2027-01-02T10:30:46.171Z
+ */
+// Optimized purr allocation pool to zero-alloc per tick
+const PURR_BUFFER_SZ = 2048;
+const _fastPurrPool = new Float32Array(PURR_BUFFER_SZ);
